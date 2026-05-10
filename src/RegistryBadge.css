@@ -1,0 +1,222 @@
+.badge-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 16px;
+}
+
+.registry-badge {
+  position: relative;
+  background: #fdf8ee;
+  border: 3px double #8b5e0a;
+  border-radius: 4px;
+  padding: 32px 28px 24px;
+  max-width: 640px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4), inset 0 0 40px rgba(139,94,10,0.05);
+  font-size: 13px;
+}
+
+/* 별 도장 - 우상단 */
+.star-seal {
+  position: absolute;
+  top: -20px;
+  right: 20px;
+  filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.3));
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  left: 14px;
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #666;
+  line-height: 1;
+}
+.close-btn:hover { color: #333; }
+
+/* 헤더 */
+.registry-header {
+  text-align: center;
+  margin-bottom: 12px;
+  padding-top: 8px;
+}
+
+.registry-gov {
+  font-size: 11px;
+  color: #666;
+  letter-spacing: 2px;
+}
+
+.registry-main-title {
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 6px;
+  color: #1a1a2e;
+  margin: 6px 0 2px;
+  border-top: 2px solid #8b5e0a;
+  border-bottom: 2px solid #8b5e0a;
+  padding: 6px 0;
+}
+
+.registry-subtitle {
+  font-size: 10px;
+  color: #888;
+  letter-spacing: 3px;
+  margin-bottom: 6px;
+}
+
+.registry-num {
+  font-size: 11px;
+  color: #555;
+  font-family: monospace;
+}
+
+/* 구분선 */
+.registry-divider {
+  border: none;
+  border-top: 1px solid #c8a96a;
+  margin: 10px 0;
+}
+
+/* 섹션 */
+.registry-section {
+  margin-bottom: 6px;
+}
+
+.section-title {
+  font-weight: 700;
+  font-size: 12px;
+  color: #1a1a2e;
+  background: #f0e8d0;
+  padding: 4px 8px;
+  margin-bottom: 4px;
+  border-left: 3px solid #c8922a;
+}
+
+/* 테이블 */
+.registry-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.registry-table th,
+.registry-table td {
+  border: 1px solid #d4b896;
+  padding: 5px 8px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.registry-table th {
+  background: #f5e9d0;
+  font-weight: 700;
+  white-space: nowrap;
+  width: 90px;
+  color: #5a3e1b;
+}
+
+.registry-table td {
+  background: white;
+  color: #1a1a2e;
+}
+
+/* 푸터 */
+.registry-footer {
+  text-align: center;
+  margin-top: 14px;
+  font-size: 10px;
+  color: #888;
+  position: relative;
+}
+
+.registry-footer p {
+  margin-bottom: 2px;
+}
+
+.official-stamp {
+  position: absolute;
+  right: 10px;
+  bottom: -10px;
+}
+
+/* 공시지가 */
+.price-total {
+  font-size: 16px;
+  font-weight: 900;
+  color: #c8922a;
+  margin-right: 10px;
+}
+
+.price-grade {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-weight: 900;
+  font-size: 13px;
+  vertical-align: middle;
+}
+
+.grade-S    { background: #6c3483; color: white; }
+.grade-Aplus { background: #1a5276; color: white; }
+.grade-A    { background: #1e8449; color: white; }
+.grade-Bplus { background: #1f618d; color: white; }
+.grade-B    { background: #117a65; color: white; }
+.grade-C    { background: #7f8c8d; color: white; }
+
+.price-pos { color: #1e8449; font-weight: 700; }
+.price-neg { color: #c0392b; font-weight: 700; }
+
+.download-btn {
+  display: block;
+  width: 100%;
+  margin-top: 16px;
+  padding: 10px 0;
+  background: #1a1a2e;
+  color: #FFFF71;
+  border: 2px solid #FFFF71;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: background 0.15s, color 0.15s;
+}
+
+.download-btn:hover:not(:disabled) {
+  background: #FFFF71;
+  color: #1a1a2e;
+}
+
+.download-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.stamp-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 3px solid #c0392b;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #c0392b;
+  font-weight: 900;
+  font-size: 14px;
+  line-height: 1.2;
+  transform: rotate(-15deg);
+  opacity: 0.8;
+}

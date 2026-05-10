@@ -1,0 +1,11 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Malgun Gothic', '맑은 고딕', 'Noto Sans KR', sans-serif;
+  background: #f5f0e8;
+  color: #1a1a2e;
+}
